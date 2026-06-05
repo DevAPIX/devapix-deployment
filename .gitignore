@@ -1,0 +1,25 @@
+# ============================================================
+# Root .gitignore for DevAPIX project
+# ============================================================
+
+# --- Build output ---
+target/
+*.jar
+*.war
+*.class
+
+# --- Secrets & local env files ---
+.env
+.env.*
+**/application-secrets.yml   # contains real DB password and JWT secret
+
+# --- IDE & OS ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+logs/
+*.log
